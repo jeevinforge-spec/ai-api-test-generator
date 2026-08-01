@@ -4,7 +4,13 @@ An AI-powered tool that parses OpenAPI/Swagger specifications and
 automatically generates test cases, including edge cases, using an LLM.
 
 ## Status
-🚧 Work in progress — Day 1 of build
+✅ Core pipeline working: parses OpenAPI specs and generates AI-powered test cases
+
+## How it works
+1. Fetches and parses an OpenAPI/Swagger spec
+2. For each endpoint, sends details to Claude
+3. Claude generates test cases including edge cases
+4. Results saved to `test_cases_output.md`
 
 ## Planned Features
 - Parse OpenAPI/Swagger specs

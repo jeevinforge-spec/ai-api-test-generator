@@ -23,7 +23,12 @@ def main():
             print('='*60)
             
             test_cases = generate_test_cases(method.upper(), endpoint, summary)
-            print(test_cases)
+
+            with open("test_cases_output.md", "a", encoding="utf-8") as f:
+                f.write(f"\n## {method.upper()} {endpoint}\n")
+                f.write(f"{summary}\n\n")
+                f.write(test_cases)
+                f.write("\n\n---\n")
             
             count += 1
 
